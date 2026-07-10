@@ -34,7 +34,6 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Back to top">
-          <span>WJS</span>
           <small>Independent AI research</small>
         </a>
         <nav aria-label="Research report navigation">
@@ -302,7 +301,6 @@ export default function Home() {
         <footer>
           <div className="section-wrap footer-grid">
             <div>
-              <span className="footer-mark">WJS</span>
               <p>Independent work on reliable AI systems, evaluation, and code generation.</p>
             </div>
             <div>

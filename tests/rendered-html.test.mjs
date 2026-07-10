@@ -30,6 +30,7 @@ test("server-renders the complete research report", async () => {
   assert.match(html, /Held-out confirmation/i);
   assert.match(html, /What this study does not establish/i);
   assert.match(html, /\/og\.png/);
+  assert.doesNotMatch(html, />WJS</);
   assert.doesNotMatch(html, /Your site is taking shape|react-loading-skeleton/i);
 });
 
