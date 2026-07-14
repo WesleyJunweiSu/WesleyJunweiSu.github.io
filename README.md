@@ -1,8 +1,7 @@
 # Agreement Is Not Confidence — research site
 
-Editorial web report for Wesley Junwei Su's code-generation uncertainty study.
-The page presents the frozen development, calibration, and held-out results without
-turning an inconclusive result into a positive claim.
+Static editorial report for Wesley Junwei Su's code-generation uncertainty study.
+The site is exported with Next.js and deployed to GitHub Pages.
 
 ## Local development
 
@@ -11,5 +10,5 @@ pnpm install
 pnpm run dev
 ```
 
-The production build is generated with `vinext build`. Research source data and
-reproducibility artifacts live in the parent repository.
+The production command is `pnpm run build`. It writes the complete static site to
+`out/` with the `/codegen-uncertainty-research` base path used by GitHub Pages.

@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  basePath: "/codegen-uncertainty-research",
+  trailingSlash: true,
 };
 
 export default nextConfig;
