@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = "https://wesleyjunweisu.github.io/codegen-uncertainty-research/";
+const siteUrl = "https://wesleyjunweisu.github.io/";
 const title = "Agreement Is Not Confidence | Wesley Junwei Su";
 const description =
   "A failure analysis of uncertainty signals for code generation: why repeated model agreement can conceal the same mistake twice.";

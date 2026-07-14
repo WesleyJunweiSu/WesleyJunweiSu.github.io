@@ -12,8 +12,9 @@ test("exports the complete research report for GitHub Pages", async () => {
   assert.match(html, /27 \/ 30/);
   assert.match(html, /Held-out confirmation/i);
   assert.match(html, /What this study does not establish/i);
-  assert.match(html, /wesleyjunweisu\.github\.io\/codegen-uncertainty-research/);
-  assert.match(html, /\/codegen-uncertainty-research\/_next\//);
+  assert.match(html, /https:\/\/wesleyjunweisu\.github\.io\//);
+  assert.match(html, /\/_next\//);
+  assert.doesNotMatch(html, /\/codegen-uncertainty-research\//);
   assert.doesNotMatch(html, /chatgpt\.site|Sign in with ChatGPT|codex-preview/i);
 });
 

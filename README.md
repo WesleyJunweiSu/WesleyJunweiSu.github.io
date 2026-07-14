@@ -11,4 +11,4 @@ pnpm run dev
 ```
 
 The production command is `pnpm run build`. It writes the complete static site to
-`out/` with the `/codegen-uncertainty-research` base path used by GitHub Pages.
+`out/` for deployment at `https://wesleyjunweisu.github.io/`.
