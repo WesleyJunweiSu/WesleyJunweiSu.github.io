@@ -128,7 +128,7 @@ a { color: inherit; }
 .route-bottom p { margin: 0; padding: 26px 10px 0; text-align: center; }
 .route-bottom p:first-child { border-right: 1px solid var(--line); }
 .interval-axis { position: relative; height: 94px; border-bottom: 1px solid var(--line); }
-.zero { position: absolute; left: 17%; inset-block: 0; border-left: 1px dashed var(--muted); }
+.zero { position: absolute; left: 6%; inset-block: 0; border-left: 1px dashed var(--muted); }
 .zero i { position: absolute; left: -3px; bottom: -21px; color: var(--muted); font: 9px var(--mono); font-style: normal; }
 .interval { position: absolute; left: 5%; right: 5%; top: 47px; height: 2px; background: var(--accent); }
 .interval i { position: absolute; top: -6px; height: 14px; border-left: 2px solid var(--accent); }

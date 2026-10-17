@@ -92,12 +92,12 @@ export default function Home() {
             <p>pairs had zero execution disagreement</p>
           </div>
           <div>
-            <strong>0.915 → 0.598</strong>
+            <strong>0.915 → 0.624</strong>
             <p>entropy AUROC, development to test</p>
           </div>
           <div>
-            <strong>+3.87 pp</strong>
-            <p>selective-accuracy lift; interval crosses zero</p>
+            <strong>+5.32 pp</strong>
+            <p>selective-accuracy lift; interval includes zero</p>
           </div>
         </section>
 
@@ -168,23 +168,25 @@ export default function Home() {
               <h3>The point estimate improved. The evidence did not confirm it.</h3>
               <p>
                 A threshold frozen on 34 calibration tasks accepted 71 of 100 untouched
-                test tasks. Selective accuracy was 78.87% versus 75.0% overall. The
-                +3.87 percentage-point lift had a bootstrap interval from −1.77 to
-                +9.95 points, so it remains inconclusive.
+                test tasks. Selective accuracy was 87.32% versus 82.0% overall. The
+                +5.32 percentage-point lift had a bootstrap interval from −0.08 to
+                +11.24 points, so it remains inconclusive. Held-out labels were
+                re-scored with official EvalPlus on Linux; the original Windows
+                evaluator gave 78.87% versus 75.0%.
               </p>
               <blockquote>
-                The held-out AUROC was 0.598. A strong development score was not a
+                The held-out AUROC was 0.624. A strong development score was not a
                 stable capability.
               </blockquote>
             </div>
             <div className="evidence-figure interval-figure" aria-label="Bootstrap confidence interval for selective accuracy lift">
-              <div className="figure-heading"><span>Selective accuracy lift</span><strong>+3.87 pp</strong></div>
+              <div className="figure-heading"><span>Selective accuracy lift</span><strong>+5.32 pp</strong></div>
               <div className="interval-axis">
                 <span className="zero"><i>0</i></span>
                 <span className="interval"><i /><b /><i /></span>
                 <span className="estimate" />
               </div>
-              <div className="axis-labels"><span>−1.77</span><span>95% bootstrap CI</span><span>+9.95</span></div>
+              <div className="axis-labels"><span>−0.08</span><span>95% bootstrap CI</span><span>+11.24</span></div>
             </div>
           </div>
         </section>
